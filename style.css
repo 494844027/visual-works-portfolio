@@ -59,3 +59,8 @@
 .admin-list{margin:0}.admin-list a[aria-current]{color:#2440d2;text-decoration:underline;text-underline-offset:4px}
 .work-status{white-space:nowrap;align-self:start;padding:2px 6px;font-weight:600;font-size:.72rem;background:#f0ece2;color:#5b4935}
 .work-status.published{background:#e5eee3;color:#285038}
+.github-sync{border-bottom:1px solid var(--rule);padding-bottom:18px;margin-bottom:20px}
+.github-sync h3{margin:0}
+.github-sync p{font-size:.92rem;margin:8px 0 13px}
+.github-sync [role="status"]{margin-bottom:0}
+.public-link{text-decoration:underline;text-underline-offset:3px;font-weight:700}
