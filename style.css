@@ -8,6 +8,7 @@
 .intro-title{overflow:hidden;padding:0 .12em .14em 0}
 .introduction h1{margin:0;font-family:"Microsoft YaHei","PingFang SC",sans-serif;font-weight:950;letter-spacing:-.105em;font-size:clamp(3rem,8vw,7.05rem);line-height:1.03;animation:heading 670ms cubic-bezier(.22,.83,.22,1) both}
 .introduction h1 span{color:#2440d2;margin-left:.13em}
+.portfolio-owner{display:block;margin-bottom:7px;font-size:clamp(1.15rem,2.4vw,1.7rem);font-weight:800;line-height:1.15}
 .introduction p{margin:0 0 .28em;padding:8px 0 7px;border-top:1px solid var(--ink);font-size:clamp(.875rem,1.35vw,1.05rem);font-weight:700;white-space:normal}
 .introduction p span{margin-inline:.46em;color:#2440d2}
 .posters{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:8px;margin-bottom:42px}
